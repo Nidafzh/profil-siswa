@@ -1,0 +1,277 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3e8ff;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background: linear-gradient(135deg, #4c1d95, #8b5cf6);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1 {
+    margin-bottom: 5px;
+}
+
+main {
+    max-width: 900px;
+    margin: 25px auto;
+    padding: 0 15px;
+}
+
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border: 2px solid #ddd6fe;
+    border-left: 8px solid #7c3aed;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(109, 40, 217, 0.1);
+}
+
+h2 {
+    color: #5b21b6;
+    margin-bottom: 12px;
+}
+
+h3 {
+    color: #6d28d9;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+nav a {
+    flex: 1;
+    text-align: center;
+    background-color: #8b5cf6;
+    color: white;
+    text-decoration: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    background-color: #5b21b6;
+}
+
+.kartu-wadah {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.kartu {
+    flex: 1 1 120px;
+    background-color: #f5f3ff;
+    border: 1px solid #ddd6fe;
+    border-left: 4px solid #7c3aed;
+    border-radius: 8px;
+    padding: 8px 12px;
+    text-align: left;
+}
+
+.kartu h3 {
+    font-size: 12px;
+    font-weight: normal;
+    color: #7c3aed;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.kartu p {
+    font-size: 16px;
+    font-weight: bold;
+    color: #4c1d95;
+}
+
+.judul-tabel {
+    margin: 25px 0 10px;
+}
+
+.tabel-wadah {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    border: 1px solid #ddd6fe;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #7c3aed;
+    color: white;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #faf5ff;
+}
+
+form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.grup {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.penuh {
+    grid-column: 1 / -1;
+}
+
+label {
+    font-weight: bold;
+    color: #4c1d95;
+}
+
+input,
+select {
+    padding: 10px;
+    border: 2px solid #ddd6fe;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+input:focus,
+select:focus {
+    outline: none;
+    border-color: #7c3aed;
+    background-color: #faf5ff;
+}
+
+button {
+    background-color: #7c3aed;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #5b21b6;
+}
+
+.judul-data {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 30px 0 10px;
+}
+
+.judul-data button,
+td button {
+    padding: 8px 14px;
+    font-size: 14px;
+}
+
+.tombol-bahaya,
+td button {
+    background-color: #be185d;
+}
+
+.tombol-bahaya:hover,
+td button:hover {
+    background-color: #831843;
+}
+
+.pesan-kosong {
+    text-align: center;
+    color: #7c3aed;
+    padding: 15px;
+}
+
+.notif {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    padding: 14px 22px;
+    border-radius: 8px;
+    color: white;
+    font-weight: bold;
+    opacity: 0;
+    transform: translateY(-20px);
+    pointer-events: none;
+    transition: 0.3s;
+    z-index: 10;
+}
+
+.notif.tampil {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.notif.sukses {
+    background-color: #7c3aed;
+}
+
+.notif.hapus {
+    background-color: #be185d;
+}
+
+footer {
+    background-color: #4c1d95;
+    color: white;
+    text-align: center;
+    padding: 18px;
+}
+
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+    }
+
+    form {
+        grid-template-columns: 1fr;
+    }
+
+    header h1 {
+        font-size: 22px;
+    }
+
+    section {
+        padding: 18px;
+    }
+
+    th,
+    td {
+        padding: 6px;
+        font-size: 14px;
+    }
+
+    .judul-data {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+}
