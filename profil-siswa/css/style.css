@@ -24,7 +24,7 @@ header h1 {
 
 main {
     max-width: 900px;
-    margin: 250px auto;
+    margin: 25px auto;
     padding: 0 15px;
 }
 
@@ -76,7 +76,7 @@ nav a:hover {
 }
 
 .kartu {
-    flex: 1 1 120px;
+    flex: 1 1 1200px;
     background-color: #f5f3ff;
     border: 1px solid #ddd6fe;
     border-left: 4px solid #7c3aed;
